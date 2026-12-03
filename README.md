@@ -1,30 +1,6 @@
 <div align="center">
 
-<img src="img/hero.png" alt="SM Studio" width="100%">
-
-<img src="img/h_skills.png" alt="Skills" width="100%">
-
-<p>
-<img src="https://img.shields.io/badge/Unity-081029?style=for-the-badge&logo=unity&logoColor=faecd6" alt="Unity">
-<img src="https://img.shields.io/badge/C%23-081029?style=for-the-badge" alt="C#">
-<img src="https://img.shields.io/badge/Python-081029?style=for-the-badge&logo=python&logoColor=faecd6" alt="Python">
-</p>
-<p>
-<img src="https://img.shields.io/badge/System%20Design-b07a4c?style=for-the-badge" alt="System Design">
-<img src="https://img.shields.io/badge/Content%20Design-b07a4c?style=for-the-badge" alt="Content Design">
-<img src="https://img.shields.io/badge/Balance-b07a4c?style=for-the-badge" alt="Balance">
-</p>
-
-<img src="img/h_tools.png" alt="Tools" width="100%">
-
-<p>
-<img src="https://img.shields.io/badge/Git-081029?style=for-the-badge&logo=git&logoColor=faecd6" alt="Git">
-<img src="https://img.shields.io/badge/GitHub-081029?style=for-the-badge&logo=github&logoColor=faecd6" alt="GitHub">
-<img src="https://img.shields.io/badge/Plastic%20SCM-081029?style=for-the-badge" alt="Plastic SCM">
-<img src="https://img.shields.io/badge/Notion-081029?style=for-the-badge&logo=notion&logoColor=faecd6" alt="Notion">
-<img src="https://img.shields.io/badge/Blender-081029?style=for-the-badge&logo=blender&logoColor=faecd6" alt="Blender">
-<img src="https://img.shields.io/badge/Claude%20Code-ff873c?style=for-the-badge" alt="Claude Code">
-</p>
+<img src="img/hero.png" alt="SM Studio. Skills: Unity, C#, Python, System Design, Content Design, Balance. Tools: Git, GitHub, Plastic SCM, Notion, Blender, Claude Code" width="100%">
 
 <img src="img/h_games.png" alt="Games" width="100%">
 
