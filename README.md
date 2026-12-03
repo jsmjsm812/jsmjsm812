@@ -17,11 +17,11 @@
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/jsmjsm812/TinyKingdom"><img src="img/card_kingdom-b.png" alt="작은 왕국. 합성으로 성장하는 모바일 타워 디펜스. 1인 개발 · 2026.08 ~ 09" width="100%"></a>
+<a href="https://jsmjsm812.github.io/portfolio/"><img src="img/card_kingdom-b.png" alt="작은 왕국. 합성으로 성장하는 모바일 타워 디펜스. 1인 개발 · 2026.08 ~ 09" width="100%"></a>
 <br><a href="https://youtu.be/5jOvFMwxCXs">영상</a>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/jsmjsm812/LAST-GLADIATOR"><img src="img/card_lg-b.png" alt="LAST GLADIATOR. 패링 중심의 소울라이크 액션 RPG. 2인 팀 · 팀장 · 2026.05 ~ 06" width="100%"></a>
+<a href="https://jsmjsm812.github.io/portfolio/"><img src="img/card_lg-b.png" alt="LAST GLADIATOR. 패링 중심의 소울라이크 액션 RPG. 2인 팀 · 팀장 · 2026.05 ~ 06" width="100%"></a>
 <br><a href="https://youtu.be/g3t2Uxi8HEQ">영상</a>
 </td>
 </tr>
@@ -31,7 +31,7 @@
 <br><a href="https://youtu.be/kNYvXD6YcRg">영상</a>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/jsmjsm812/Maple-Survivor_jsm"><img src="img/card_maple-b.png" alt="메이플 서바이버. 자동 발사 무기로 버티는 생존 게임. 1인 개발 · 2026.04" width="100%"></a>
+<a href="https://jsmjsm812.github.io/portfolio/"><img src="img/card_maple-b.png" alt="메이플 서바이버. 자동 발사 무기로 버티는 생존 게임. 1인 개발 · 2026.04" width="100%"></a>
 <br><a href="https://jsmjsm812.github.io/portfolio/">영상</a>
 </td>
 </tr>
