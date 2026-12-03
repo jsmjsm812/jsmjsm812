@@ -18,7 +18,7 @@
 <tr>
 <td width="50%" align="center" valign="top">
 <img src="img/card_kingdom.png" alt="작은 왕국. 합성으로 성장하는 모바일 타워 디펜스. 1인 개발 · 2026.08 ~ 09" width="100%">
-<br><a href="https://youtu.be/5jOvFMwxCXs">영상</a> · <a href="https://github.com/jsmjsm812/TinyKingdom/releases">빌드</a>
+<br><a href="https://youtu.be/5jOvFMwxCXs">영상</a>
 </td>
 <td width="50%" align="center" valign="top">
 <img src="img/card_lg.png" alt="LAST GLADIATOR. 패링 중심의 소울라이크 액션 RPG. 2인 팀 · 팀장 · 2026.05 ~ 06" width="100%">
@@ -32,7 +32,7 @@
 </td>
 <td width="50%" align="center" valign="top">
 <img src="img/card_maple.png" alt="메이플 서바이버. 자동 발사 무기로 버티는 서바이벌. 1인 개발 · 2026.04" width="100%">
-<br><a href="https://jsmjsm812.github.io/portfolio/">영상</a> · <a href="https://github.com/jsmjsm812/Maple-Survivor_jsm">빌드</a>
+<br><a href="https://jsmjsm812.github.io/portfolio/">영상</a>
 </td>
 </tr>
 </table>
