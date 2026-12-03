@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="img/banner.png" alt="Sungmin's Game Lab" width="100%">
+<img src="img/logo.png" alt="SM Studio" width="320">
 
 ### 게임을 기획하고 Unity로 끝까지 만듭니다
 
