@@ -44,31 +44,31 @@
 <tr>
 <td width="50%" valign="top">
 <img src="img/reborn.jpg" alt="환생했더니 무기였습니다" width="100%">
-<br><b>환생했더니 무기였습니다</b><br>환생할 때 다음 생의 무기를 고르는 방치형 RPG<br><sub>1인 개발 · 2026.11.24 ~ 12.03</sub><br><a href="https://jsmjsm812.github.io/portfolio/">플레이 영상</a>
+<br><b>환생했더니 무기였습니다</b><br>환생할 때 다음 생의 무기를 고르는 방치형 RPG<br><sub>1인 개발 · 2026.11.24 ~ 12.03</sub><br><a href="https://jsmjsm812.github.io/portfolio/">영상</a>
 </td>
 <td width="50%" valign="top">
 <img src="img/mawang.jpg" alt="용사 때문에 레벨업" width="100%">
-<br><b>용사 때문에 레벨업</b><br>마왕이 되어 용사를 막는 역방향 타워 디펜스<br><sub>5인 팀 · 2026.09 ~ 10</sub><br><a href="https://store.onstove.com/ko/games/106167">STOVE</a> · <a href="https://github.com/OZ-GAME-LAB/OZGL2_1">코드</a>
+<br><b>용사 때문에 레벨업</b><br>마왕이 되어 용사를 막는 역방향 타워 디펜스<br><sub>5인 팀 · 2026.09 ~ 10</sub><br><a href="https://store.onstove.com/ko/games/106167">STOVE</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <img src="img/kingdom.jpg" alt="작은 왕국" width="100%">
-<br><b>작은 왕국</b><br>합성으로 성장하는 모바일 로그라이트 타워 디펜스<br><sub>1인 개발 · 2026.08 ~ 09</sub><br><a href="https://github.com/jsmjsm812/TinyKingdom">코드</a>
+<br><b>작은 왕국</b><br>합성으로 성장하는 모바일 로그라이트 타워 디펜스<br><sub>1인 개발 · 2026.08 ~ 09</sub><br><a href="https://youtu.be/5jOvFMwxCXs">영상</a> · <a href="https://github.com/jsmjsm812/TinyKingdom/releases">빌드</a>
 </td>
 <td width="50%" valign="top">
 <img src="img/lg.jpg" alt="LAST GLADIATOR" width="100%">
-<br><b>LAST GLADIATOR</b><br>패링 중심의 소울라이크 액션 RPG<br><sub>2인 팀 · 팀장 · 2026.05 ~ 06</sub><br><a href="https://youtu.be/g3t2Uxi8HEQ">영상</a> · <a href="https://github.com/jsmjsm812/LAST-GLADIATOR">코드</a>
+<br><b>LAST GLADIATOR</b><br>패링 중심의 소울라이크 액션 RPG<br><sub>2인 팀 · 팀장 · 2026.05 ~ 06</sub><br><a href="https://youtu.be/g3t2Uxi8HEQ">영상</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <img src="img/wc.jpg" alt="Witch Chronicle" width="100%">
-<br><b>Witch Chronicle</b><br>라이프 시뮬과 턴제 전투 RPG<br><sub>5인 팀 · 팀장 · 2026.06 ~ 08</sub><br><a href="https://youtu.be/kNYvXD6YcRg">영상</a> · <a href="https://github.com/jsmjsm812/WitchChronicle">코드</a>
+<br><b>Witch Chronicle</b><br>라이프 시뮬과 턴제 전투 RPG<br><sub>5인 팀 · 팀장 · 2026.06 ~ 08</sub><br><a href="https://youtu.be/kNYvXD6YcRg">영상</a>
 </td>
 <td width="50%" valign="top">
 <img src="img/maple.jpg" alt="메이플 서바이버" width="100%">
-<br><b>메이플 서바이버</b><br>자동 발사 무기로 20웨이브를 버티는 서바이벌<br><sub>1인 개발 · 2026.04</sub><br><a href="https://github.com/jsmjsm812/Maple-Survivor_jsm">빌드</a>
+<br><b>메이플 서바이버</b><br>자동 발사 무기로 20웨이브를 버티는 서바이벌<br><sub>1인 개발 · 2026.04</sub><br><a href="https://jsmjsm812.github.io/portfolio/">영상</a> · <a href="https://github.com/jsmjsm812/Maple-Survivor_jsm">빌드</a>
 </td>
 </tr>
 </table>
