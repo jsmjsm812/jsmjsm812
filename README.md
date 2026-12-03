@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="img/hero.png" alt="SM Studio. Skills: Unity, C#, Python, System Design, Content Design, Balance. Tools: Git, GitHub, Plastic SCM, Notion, Blender, Claude Code" width="100%">
+<img src="img/hero-skills.png" alt="SM Studio. Skills: Unity, C#, Python, System Design, Content Design, Balance. Tools: Git, GitHub, Plastic SCM, Notion, Blender, Claude Code" width="100%">
 
 <img src="img/h_games.png" alt="Games" width="100%">
 
